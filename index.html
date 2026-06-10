@@ -1,49 +1,193 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mundial de Fútbol</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <input type="checkbox" id="nav-toggle">
   <nav class="navbar">
-    <label for="nav-toggle" class="hamburger">
-    </label>
+    <label for="nav-toggle" class="hamburger">&#9776;</label>
     <center><h1>Mundial de Fútbol</h1></center>
-  <ul class="nav-links">
-    <li><a href="#sedes">Sedes</a></li>
-    <li><a href="#grupos">Fases de Grupo</a></li>
-    <li><a href="#campeones">Campeones y Subcampeones</a></li>
-    <li><a href="#goleadores">Goleadores y Asistidores</a></li>
-    <li><a href="#premios">Premios Históricos</a></li>
-   <li><a href="#controversias">Hechos Históricos y Controversias</a></li>
-  </ul>
+    <ul class="nav-links">
+      <li><a href="#sedes">Sedes</a></li>
+      <li><a href="#grupos">Fases de Grupo</a></li>
+      <li><a href="#campeones">Campeones y Subcampeones</a></li>
+      <li><a href="#goleadores">Goleadores y Asistidores</a></li>
+      <li><a href="#premios">Premios Históricos</a></li>
+      <li><a href="#controversias">Hechos e Historias</a></li>
+    </ul>
   </nav>
+
   <main>
     <section id="sedes">
-    <h2>Sedes</h2>
-    
-  </section>
+      <h2>Sedes Históricas de los Mundiales</h2>
+      <p>Desde el primer torneo en 1930, el Mundial ha viajado por todo el mundo, uniendo culturas y pasiones.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Año</th>
+            <th>Sede Principal</th>
+            <th>Continente</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1930</td><td>Uruguay</td><td>América del Sur</td></tr>
+          <tr><td>1934</td><td>Italia</td><td>Europa</td></tr>
+          <tr><td>1938</td><td>Francia</td><td>Europa</td></tr>
+          <tr><td>1950</td><td>Brasil</td><td>América del Sur</td></tr>
+          <tr><td>1954</td><td>Suiza</td><td>Europa</td></tr>
+          <tr><td>1958</td><td>Suecia</td><td>Europa</td></tr>
+          <tr><td>1962</td><td>Chile</td><td>América del Sur</td></tr>
+          <tr><td>1966</td><td>Inglaterra</td><td>Europa</td></tr>
+          <tr><td>1970</td><td>México</td><td>América del Norte</td></tr>
+          <tr><td>1974</td><td>Alemania Federal</td><td>Europa</td></tr>
+          <tr><td>1978</td><td>Argentina</td><td>América del Sur</td></tr>
+          <tr><td>1982</td><td>España</td><td>Europa</td></tr>
+          <tr><td>1986</td><td>México</td><td>América del Norte</td></tr>
+          <tr><td>1990</td><td>Italia</td><td>Europa</td></tr>
+          <tr><td>1994</td><td>Estados Unidos</td><td>América del Norte</td></tr>
+          <tr><td>1998</td><td>Francia</td><td>Europa</td></tr>
+          <tr><td>2002</td><td>Corea del Sur / Japón</td><td>Asia</td></tr>
+          <tr><td>2006</td><td>Alemania</td><td>Europa</td></tr>
+          <tr><td>2010</td><td>Sudáfrica</td><td>África</td></tr>
+          <tr><td>2014</td><td>Brasil</td><td>América del Sur</td></tr>
+          <tr><td>2018</td><td>Rusia</td><td>Europa</td></tr>
+          <tr><td>2022</td><td>Catar</td><td>Asia</td></tr>
+          <tr><td>2026</td><td>EE. UU. / México / Canadá</td><td>América del Norte</td></tr>
+        </tbody>
+      </table>
+    </section>
 
-  <section id="grupos">
-    <h2>Fases de Grupo</h2>
-  </section>
+    <hr>
 
-  <section id="campeones">
-    <h2>Campeones y Subcampeones</h2>
-  </section>
+    <section id="grupos">
+      <h2>Fases de Grupo y Formato</h2>
+      <p>El formato del torneo ha evolucionado constantemente. En los primeros mundiales se jugaba directamente por eliminación o en grupos pequeños de 4 equipos.</p>
+      <div class="info-box">
+        <h3>Evolución del Formato:</h3>
+        <ul>
+          <li><strong>Formato Clásico (1998 - 2022):</strong> 32 selecciones divididas en 8 grupos de 4 equipos cada uno. Los dos mejores de cada grupo clasificaban a los octavos de final.</li>
+          <li><strong>Nuevo Formato (A partir de 2026):</strong> El torneo se expande a 48 selecciones clasificadas, distribuidas en 12 grupos de 4 equipos, abriendo el paso a una ronda previa de dieciseisavos de final.</li>
+        </ul>
+      </div>
+    </section>
 
-  <section id="goleadores">
-    <h2>Goleadores y Asistidores</h2>
-  </section>
+    <hr>
 
-  <section id="premios">
-    <h2>Premios Históricos</h2>
-  </section>
+    <section id="campeones">
+      <h2>Campeones, Subcampeones y Tercer Puesto</h2>
+      <p>A lo largo de la historia, muy pocas naciones han logrado levantar la ansiada Copa del Mundo.</p>
+      
+      <div class="team-images">
+        <div class="image-card">
+          <img src="argentina_2022.jpg" alt="Selección Argentina Campeona">
+          <p>Argentina - Campeón Actual (Catar 2022)</p>
+        </div>
+      </div>
 
-  <section id="controversias">
-    <h2>Hechos Históricos y Controversias</h2>
-  </section>
+      <table>
+        <thead>
+          <tr>
+            <th>Mundial</th>
+            <th>Campeón 🏆</th>
+            <th>Subcampeón 🥈</th>
+            <th>Tercer Puesto 🥉</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Catar 2022</td><td>Argentina</td><td>Francia</td><td>Croacia</td></tr>
+          <tr><td>Rusia 2018</td><td>Francia</td><td>Croacia</td><td>Bélgica</td></tr>
+          <tr><td>Brasil 2014</td><td>Alemania</td><td>Argentina</td><td>Países Bajos</td></tr>
+          <tr><td>Sudáfrica 2010</td><td>España</td><td>Países Bajos</td><td>Alemania</td></tr>
+          <tr><td>Alemania 2006</td><td>Italia</td><td>Francia</td><td>Alemania</td></tr>
+          <tr><td>Corea-Japón 2002</td><td>Brasil</td><td>Alemania</td><td>Turquía</td></tr>
+          <tr><td>Francia 1998</td><td>Francia</td><td>Brasil</td><td>Croacia</td></tr>
+          <tr><td>Italia 1990</td><td>Alemania Fed.</td><td>Argentina</td><td>Italia</td></tr>
+          <tr><td>México 1986</td><td>Argentina</td><td>Alemania Fed.</td><td>Francia</td></tr>
+          <tr><td>Argentina 1978</td><td>Argentina</td><td>Países Bajos</td><td>Brasil</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <section id="goleadores">
+      <h2>Tabla de Goleadores y Asistidores Históricos</h2>
+      <p>Los máximos artilleros y los asistentes que dejaron una huella imborrable en la historia de las fases finales mundiales.</p>
+      
+      <div class="tables-container">
+        <div class="table-half">
+          <h3>Máximos Goleadores</h3>
+          <table>
+            <thead>
+              <tr><th>Jugador</th><th>Selección</th><th>Goles</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Miroslav Klose</td><td>Alemania</td><td>16</td></tr>
+              <tr><td>Ronaldo Nazário</td><td>Brasil</td><td>15</td></tr>
+              <tr><td>Gerd Müller</td><td>Alemania</td><td>14</td></tr>
+              <tr><td>Just Fontaine</td><td>Francia</td><td>13</td></tr>
+              <tr><td>Lionel Messi</td><td>Argentina</td><td>13</td></tr>
+              <tr><td>Pelé</td><td>Brasil</td><td>12</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-half">
+          <h3>Máximos Asistidores</h3>
+          <table>
+            <thead>
+              <tr><th>Jugador</th><th>Selección</th><th>Asistencias</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Pelé</td><td>Brasil</td><td>10</td></tr>
+              <tr><td>Lionel Messi</td><td>Argentina</td><td>8</td></tr>
+              <tr><td>Diego Maradona</td><td>Argentina</td><td>8</td></tr>
+              <tr><td>Pierre Littbarski</td><td>Alemania</td><td>7</td></tr>
+              <tr><td>Grzegorz Lato</td><td>Polonia</td><td>7</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <section id="premios">
+      <h2>Historia de los Premios Oficiales</h2>
+      <p>La FIFA otorga distinciones oficiales al terminar cada Copa del Mundo para premiar las actuaciones individuales excepcionales:</p>
+      <ul class="premios-list">
+        <li><strong>Balón de Oro (MVP):</strong> Otorgado al mejor jugador del torneo de forma oficial desde 1982. (Ej: Lionel Messi en 2014 y 2022).</li>
+        <li><strong>Bota de Oro (Goleador):</strong> Entregada al máximo anotador de la edición. (Ej: Kylian Mbappé en 2022 con 8 goles).</li>
+        <li><strong>Guante de Oro (Mejor Arquero):</strong> Premio al portero más destacado, antes conocido como Premio Lev Yashin. (Ej: Emiliano Martínez en 2022).</li>
+        <li><strong>Mejor Jugador Joven:</strong> Reconocimiento al futbolista menor de 21 años con mejor rendimiento. (Ej: Enzo Fernández en 2022).</li>
+        <li><strong>Premio Fair Play:</strong> Otorgado a la selección con el mejor registro de juego limpio y deportividad durante el torneo.</li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <section id="controversias">
+      <h2>Hechos Históricos y Controversias</h2>
+      <p>No todo ha sido fútbol; las Copas del Mundo han estado rodeadas de política, picardía y momentos insólitos.</p>
+      <div class="controversia-item">
+        <h3>El Maracanazo (Brasil 1950)</h3>
+        <p>Uruguay derrotó contra todo pronóstico al local Brasil en la última fecha del torneo en un repleto Estadio Maracaná, provocando la mayor tragedia deportiva en la historia de Brasil.</p>
+      </div>
+      <div class="controversia-item">
+        <h3>La Mano de Dios y El Gol del Siglo (México 1986)</h3>
+        <p>En el partido de cuartos de final entre Argentina e Inglaterra, Diego Armando Maradona anotó dos goles históricos: uno con la mano que pasó inadvertido por el árbitro, y minutos después, el considerado mejor gol de la historia eludiendo a media selección inglesa.</p>
+      </div>
+      <div class="controversia-item">
+        <h3>El Cabezazo de Zidane (Alemania 2006)</h3>
+        <p>En la gran final entre Francia e Italia, la estrella mundial Zinedine Zidane fue expulsado en su último partido profesional tras propinarle un violento cabezazo en el pecho al defensor italiano Marco Materazzi luego de una provocación verbal.</p>
+      </div>
+    </section>
   </main>
+
   <footer class="footer"> 
       <center><p>Lucas Viñolo Lafuente · Alexis Uriel Gomez Duarte</p></center>
       <center><p>6°2 · 2026</p></center>

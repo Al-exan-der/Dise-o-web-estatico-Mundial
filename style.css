@@ -63,8 +63,127 @@ main {
     padding: 16px 0;
 }
 body {
-    min-height: 100vh;    /* el body ocupa al menos toda la pantalla */
-    display: flex;       
+    min-height: 100vh;    
     flex-direction: column; 
 }
 
+
+main {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    color: #ffffff; 
+}
+
+section {
+    padding: 40px 0;
+}
+
+h2 {
+    color: #ffcc00; 
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #00e5ff; 
+    margin: 15px 0;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 20px 0;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+th, td {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #4a005c;
+    color: #ffcc00;
+}
+
+tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+
+.tables-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.table-half {
+    flex: 1;
+    min-width: 300px;
+}
+
+
+ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+.info-box, .controversia-item {
+    background-color: rgba(255, 255, 255, 0.07);
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    border-left: 4px solid #ffcc00;
+}
+
+
+.team-images {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.image-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.image-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+
+.nav-links a {
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+.nav-links a:hover {
+    background-color: #ffffff;
+    color: #340041;
+}
