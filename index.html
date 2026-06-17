@@ -1,89 +1,336 @@
 <!DOCTYPE html>
+
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mundial de Fútbol</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mundial de Fútbol</title>
+<link href="style.css" rel="stylesheet"/>
 </head>
 <body>
-  <input type="checkbox" id="nav-toggle">
-  <nav class="navbar" aria-label="Menú principal">
-    <label for="nav-toggle" class="hamburger" aria-label="Abrir menú de navegación">&#9776;</label>
-    <h1>Mundial de Fútbol</h1>
-    <ul class="nav-links">
-      <li><a href="#sedes">Sedes</a></li>
-      <li><a href="#grupos">Fases de Grupo</a></li>
-      <li><a href="#campeones">Campeones y Subcampeones</a></li>
-      <li><a href="#goleadores">Goleadores y Asistidores</a></li>
-      <li><a href="#premios">Premios Históricos</a></li>
-      <li><a href="#controversias">Hechos Históricos y Controversias</a></li>
-    </ul>
-  </nav>
-
-  <main>
-    <section id="sedes">
-      <h2>Sedes</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Año</th>
-            <th>Sede Principal</th>
-            <th>Continente</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>1930</td><td>Uruguay</td><td>América del Sur</td></tr>
-          <tr><td>1934</td><td>Italia</td><td>Europa</td></tr>
-          <tr><td>1938</td><td>Francia</td><td>Europa</td></tr>
-          <tr><td>1950</td><td>Brasil</td><td>América del Sur</td></tr>
-          <tr><td>1954</td><td>Suiza</td><td>Europa</td></tr>
-          <tr><td>1958</td><td>Suecia</td><td>Europa</td></tr>
-          <tr><td>1962</td><td>Chile</td><td>América del Sur</td></tr>
-          <tr><td>1966</td><td>Inglaterra</td><td>Europa</td></tr>
-          <tr><td>1970</td><td>México</td><td>América del Norte</td></tr>
-          <tr><td>1974</td><td>Alemania Federal</td><td>Europa</td></tr>
-          <tr><td>1978</td><td>Argentina</td><td>América del Sur</td></tr>
-          <tr><td>1982</td><td>España</td><td>Europa</td></tr>
-          <tr><td>1986</td><td>México</td><td>América del Norte</td></tr>
-          <tr><td>1990</td><td>Italia</td><td>Europa</td></tr>
-          <tr><td>1994</td><td>Estados Unidos</td><td>América del Norte</td></tr>
-          <tr><td>1998</td><td>Francia</td><td>Europa</td></tr>
-          <tr><td>2002</td><td>Corea del Sur / Japón</td><td>Asia</td></tr>
-          <tr><td>2006</td><td>Alemania</td><td>Europa</td></tr>
-          <tr><td>2010</td><td>Sudáfrica</td><td>África</td></tr>
-          <tr><td>2014</td><td>Brasil</td><td>América del Sur</td></tr>
-          <tr><td>2018</td><td>Rusia</td><td>Europa</td></tr>
-          <tr><td>2022</td><td>Catar</td><td>Asia</td></tr>
-          <tr><td>2026</td><td>EE. UU. / México / Canadá</td><td>América del Norte</td></tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section id="grupos">
-      <h2>Fases de Grupo</h2>
-    </section>
-
-    <section id="campeones">
-      <h2>Campeones y Subcampeones</h2>
-    </section>
-
-    <section id="goleadores">
-      <h2>Goleadores y Asistidores</h2>
-    </section>
-
-    <section id="premios">
-      <h2>Premios Históricos</h2>
-    </section>
-
-    <section id="controversias">
-      <h2>Hechos Históricos y Controversias</h2>
-    </section>
-  </main>
-
-  <footer class="footer">
-      <p>Lucas Viñolo Lafuente · Alexis Uriel Gomez Duarte</p>
-      <p>6°2 · 2026</p>
-  </footer>
+<input id="nav-toggle" type="checkbox"/>
+<nav aria-label="Menú principal" class="navbar">
+<label aria-label="Abrir menú de navegación" class="hamburger" for="nav-toggle">☰</label>
+<h1>Mundial de Fútbol</h1>
+<ul class="nav-links">
+<li><a href="#sedes">Sedes</a></li>
+<li><a href="#grupos">Fase de Grupos</a></li>
+<li><a href="#campeones">Campeones y Subcampeones</a></li>
+<li><a href="#goleadores">Goleadores y Asistidores</a></li>
+<li><a href="#premios">Premios Históricos</a></li>
+<li><a href="#controversias">Hechos Históricos y Controversias</a></li>
+</ul>
+</nav>
+<main>
+<section id="sedes">
+<h2>Sedes</h2>
+<table>
+<thead>
+<tr>
+<th>Año</th>
+<th>Sede Principal</th>
+<th>Continente</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>1930</td><td>Uruguay</td><td>América del Sur</td></tr>
+<tr><td>1934</td><td>Italia</td><td>Europa</td></tr>
+<tr><td>1938</td><td>Francia</td><td>Europa</td></tr>
+<tr><td>1950</td><td>Brasil</td><td>América del Sur</td></tr>
+<tr><td>1954</td><td>Suiza</td><td>Europa</td></tr>
+<tr><td>1958</td><td>Suecia</td><td>Europa</td></tr>
+<tr><td>1962</td><td>Chile</td><td>América del Sur</td></tr>
+<tr><td>1966</td><td>Inglaterra</td><td>Europa</td></tr>
+<tr><td>1970</td><td>México</td><td>América del Norte</td></tr>
+<tr><td>1974</td><td>Alemania Federal</td><td>Europa</td></tr>
+<tr><td>1978</td><td>Argentina</td><td>América del Sur</td></tr>
+<tr><td>1982</td><td>España</td><td>Europa</td></tr>
+<tr><td>1986</td><td>México</td><td>América del Norte</td></tr>
+<tr><td>1990</td><td>Italia</td><td>Europa</td></tr>
+<tr><td>1994</td><td>Estados Unidos</td><td>América del Norte</td></tr>
+<tr><td>1998</td><td>Francia</td><td>Europa</td></tr>
+<tr><td>2002</td><td>Corea del Sur / Japón</td><td>Asia</td></tr>
+<tr><td>2006</td><td>Alemania</td><td>Europa</td></tr>
+<tr><td>2010</td><td>Sudáfrica</td><td>África</td></tr>
+<tr><td>2014</td><td>Brasil</td><td>América del Sur</td></tr>
+<tr><td>2018</td><td>Rusia</td><td>Europa</td></tr>
+<tr><td>2022</td><td>Catar</td><td>Asia</td></tr>
+<tr><td>2026</td><td>EE. UU. / México / Canadá</td><td>América del Norte</td></tr>
+</tbody>
+</table>
+</section>
+<section id="grupos">
+<h2>Fase de Grupos</h2>
+<details class="mundial">
+<summary>Uruguay 1930</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo 1</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Argentina</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>10</td><td>4</td><td>+6</td></tr><tr><td>Chile</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>5</td><td>3</td><td>+2</td></tr><tr><td>Francia</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>México</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>4</td><td>13</td><td>-9</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 2</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Yugoslavia</td><td>4</td><td>2</td><td>2</td><td>0</td><td>0</td><td>6</td><td>1</td><td>+5</td></tr><tr><td>Brasil</td><td>2</td><td>2</td><td>1</td><td>0</td><td>1</td><td>5</td><td>2</td><td>+3</td></tr><tr><td>Bolivia</td><td>0</td><td>2</td><td>0</td><td>0</td><td>2</td><td>0</td><td>8</td><td>-8</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 3</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Uruguay</td><td>4</td><td>2</td><td>2</td><td>0</td><td>0</td><td>5</td><td>0</td><td>+5</td></tr><tr><td>Rumanía</td><td>2</td><td>2</td><td>1</td><td>0</td><td>1</td><td>3</td><td>5</td><td>-2</td></tr><tr><td>Perú</td><td>0</td><td>2</td><td>0</td><td>0</td><td>2</td><td>1</td><td>4</td><td>-3</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 4</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>EE. UU.</td><td>4</td><td>2</td><td>2</td><td>0</td><td>0</td><td>6</td><td>0</td><td>+6</td></tr><tr><td>Paraguay</td><td>2</td><td>2</td><td>1</td><td>0</td><td>1</td><td>1</td><td>3</td><td>-2</td></tr><tr><td>Bélgica</td><td>0</td><td>2</td><td>0</td><td>0</td><td>2</td><td>0</td><td>4</td><td>-4</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>Brasil 1950</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo 1</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Brasil</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>8</td><td>2</td><td>+6</td></tr><tr><td>Yugoslavia</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>7</td><td>3</td><td>+4</td></tr><tr><td>Suiza</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>6</td><td>-2</td></tr><tr><td>México</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>10</td><td>-8</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 2</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>España</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>6</td><td>1</td><td>+5</td></tr><tr><td>Inglaterra</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Chile</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>5</td><td>6</td><td>-1</td></tr><tr><td>EE. UU.</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>4</td><td>8</td><td>-4</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 3</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Suecia</td><td>3</td><td>2</td><td>1</td><td>1</td><td>0</td><td>5</td><td>4</td><td>+1</td></tr><tr><td>Italia</td><td>2</td><td>2</td><td>1</td><td>0</td><td>1</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>Paraguay</td><td>1</td><td>2</td><td>0</td><td>1</td><td>1</td><td>2</td><td>4</td><td>-2</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 4</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Uruguay</td><td>2</td><td>1</td><td>1</td><td>0</td><td>0</td><td>8</td><td>0</td><td>+8</td></tr><tr><td>Bolivia</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>8</td><td>-8</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>Suiza 1954</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo 1</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Brasil</td><td>3</td><td>2</td><td>1</td><td>1</td><td>0</td><td>6</td><td>1</td><td>+5</td></tr><tr><td>Yugoslavia</td><td>3</td><td>2</td><td>1</td><td>1</td><td>0</td><td>2</td><td>1</td><td>+1</td></tr><tr><td>Francia</td><td>2</td><td>2</td><td>1</td><td>0</td><td>1</td><td>3</td><td>3</td><td>0</td></tr><tr><td>México</td><td>0</td><td>2</td><td>0</td><td>0</td><td>2</td><td>2</td><td>8</td><td>-6</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 2</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Hungría</td><td>4</td><td>2</td><td>2</td><td>0</td><td>0</td><td>17</td><td>3</td><td>+14</td></tr><tr><td>Alemania Federal</td><td>2</td><td>2</td><td>1</td><td>0</td><td>1</td><td>7</td><td>9</td><td>-2</td></tr><tr><td>Turquía</td><td>2</td><td>2</td><td>1</td><td>0</td><td>1</td><td>8</td><td>4</td><td>+4</td></tr><tr><td>Corea del Sur</td><td>0</td><td>2</td><td>0</td><td>0</td><td>2</td><td>0</td><td>16</td><td>-16</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 3</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Austria</td><td>4</td><td>2</td><td>2</td><td>0</td><td>0</td><td>9</td><td>0</td><td>+9</td></tr><tr><td>Uruguay</td><td>4</td><td>2</td><td>2</td><td>0</td><td>0</td><td>6</td><td>0</td><td>+6</td></tr><tr><td>Checoslovaquia</td><td>0</td><td>2</td><td>0</td><td>0</td><td>2</td><td>0</td><td>7</td><td>-7</td></tr><tr><td>Escocia</td><td>0</td><td>2</td><td>0</td><td>0</td><td>2</td><td>0</td><td>8</td><td>-8</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 4</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Inglaterra</td><td>3</td><td>2</td><td>1</td><td>1</td><td>0</td><td>6</td><td>4</td><td>+2</td></tr><tr><td>Suiza</td><td>2</td><td>2</td><td>1</td><td>0</td><td>1</td><td>2</td><td>3</td><td>-1</td></tr><tr><td>Italia</td><td>2</td><td>2</td><td>1</td><td>0</td><td>1</td><td>5</td><td>3</td><td>+2</td></tr><tr><td>Bélgica</td><td>1</td><td>2</td><td>0</td><td>1</td><td>1</td><td>5</td><td>8</td><td>-3</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>Suecia 1958</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo 1</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Alemania Federal</td><td>4</td><td>3</td><td>1</td><td>2</td><td>0</td><td>7</td><td>5</td><td>+2</td></tr><tr><td>Argentina</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>5</td><td>-1</td></tr><tr><td>Irlanda del Norte</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>8</td><td>4</td><td>+4</td></tr><tr><td>Checoslovaquia</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>5</td><td>10</td><td>-5</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 2</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Francia</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>11</td><td>7</td><td>+4</td></tr><tr><td>Yugoslavia</td><td>4</td><td>3</td><td>1</td><td>2</td><td>0</td><td>7</td><td>6</td><td>+1</td></tr><tr><td>Paraguay</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>9</td><td>12</td><td>-3</td></tr><tr><td>Escocia</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>4</td><td>6</td><td>-2</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 3</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Suecia</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>5</td><td>1</td><td>+4</td></tr><tr><td>Gales</td><td>3</td><td>3</td><td>0</td><td>3</td><td>0</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Hungría</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>6</td><td>3</td><td>+3</td></tr><tr><td>México</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>1</td><td>8</td><td>-7</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 4</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Brasil</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>5</td><td>0</td><td>+5</td></tr><tr><td>Unión Soviética</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>4</td><td>0</td></tr><tr><td>Inglaterra</td><td>3</td><td>3</td><td>0</td><td>3</td><td>0</td><td>4</td><td>4</td><td>0</td></tr><tr><td>Austria</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>7</td><td>-5</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>Chile 1962</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo 1</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Unión Soviética</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>8</td><td>5</td><td>+3</td></tr><tr><td>Yugoslavia</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>8</td><td>3</td><td>+5</td></tr><tr><td>Uruguay</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>4</td><td>6</td><td>-2</td></tr><tr><td>Colombia</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>5</td><td>11</td><td>-6</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 2</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Alemania Federal</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>4</td><td>1</td><td>+3</td></tr><tr><td>Chile</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>5</td><td>3</td><td>+2</td></tr><tr><td>Italia</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>2</td><td>+1</td></tr><tr><td>Suiza</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>8</td><td>-6</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 3</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Brasil</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>4</td><td>1</td><td>+3</td></tr><tr><td>Checoslovaquia</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>3</td><td>-1</td></tr><tr><td>México</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>3</td><td>4</td><td>-1</td></tr><tr><td>España</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>3</td><td>-1</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 4</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Hungría</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>8</td><td>2</td><td>+6</td></tr><tr><td>Inglaterra</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>Argentina</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>3</td><td>-1</td></tr><tr><td>Bulgaria</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>1</td><td>7</td><td>-6</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>Inglaterra 1966</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo 1</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Inglaterra</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>4</td><td>0</td><td>+4</td></tr><tr><td>Uruguay</td><td>4</td><td>3</td><td>1</td><td>2</td><td>0</td><td>2</td><td>1</td><td>+1</td></tr><tr><td>México</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>1</td><td>3</td><td>-2</td></tr><tr><td>Francia</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>5</td><td>-3</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 2</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Alemania Federal</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>7</td><td>1</td><td>+6</td></tr><tr><td>Argentina</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>4</td><td>1</td><td>+3</td></tr><tr><td>España</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>4</td><td>5</td><td>-1</td></tr><tr><td>Suiza</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>1</td><td>9</td><td>-8</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 3</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Portugal</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>9</td><td>2</td><td>+7</td></tr><tr><td>Hungría</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>7</td><td>5</td><td>+2</td></tr><tr><td>Brasil</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>4</td><td>6</td><td>-2</td></tr><tr><td>Bulgaria</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>1</td><td>8</td><td>-7</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 4</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Unión Soviética</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>6</td><td>1</td><td>+5</td></tr><tr><td>Corea del Norte</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>4</td><td>-2</td></tr><tr><td>Italia</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Chile</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>5</td><td>-3</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>México 1970</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo 1</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Unión Soviética</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>6</td><td>1</td><td>+5</td></tr><tr><td>México</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>5</td><td>0</td><td>+5</td></tr><tr><td>Bélgica</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>4</td><td>5</td><td>-1</td></tr><tr><td>El Salvador</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>0</td><td>9</td><td>-9</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 2</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Italia</td><td>4</td><td>3</td><td>1</td><td>2</td><td>0</td><td>1</td><td>0</td><td>+1</td></tr><tr><td>Uruguay</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>1</td><td>+1</td></tr><tr><td>Suecia</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Israel</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>1</td><td>3</td><td>-2</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 3</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Brasil</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>8</td><td>3</td><td>+5</td></tr><tr><td>Inglaterra</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>2</td><td>1</td><td>+1</td></tr><tr><td>Rumanía</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>4</td><td>5</td><td>-1</td></tr><tr><td>Checoslovaquia</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>7</td><td>-5</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 4</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Alemania Federal</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>10</td><td>4</td><td>+6</td></tr><tr><td>Perú</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>7</td><td>5</td><td>+2</td></tr><tr><td>Bulgaria</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>5</td><td>9</td><td>-4</td></tr><tr><td>Marruecos</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>6</td><td>-4</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>Alemania 1974</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo 1</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>República Democrática Alemana</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>4</td><td>1</td><td>+3</td></tr><tr><td>Alemania Federal</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>4</td><td>1</td><td>+3</td></tr><tr><td>Chile</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>1</td><td>2</td><td>-1</td></tr><tr><td>Australia</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>0</td><td>5</td><td>-5</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 2</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Yugoslavia</td><td>4</td><td>3</td><td>1</td><td>2</td><td>0</td><td>10</td><td>1</td><td>+9</td></tr><tr><td>Brasil</td><td>4</td><td>3</td><td>1</td><td>2</td><td>0</td><td>3</td><td>0</td><td>+3</td></tr><tr><td>Escocia</td><td>4</td><td>3</td><td>1</td><td>2</td><td>0</td><td>3</td><td>1</td><td>+2</td></tr><tr><td>Zaire</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>0</td><td>14</td><td>-14</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 3</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Países Bajos</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>6</td><td>1</td><td>+5</td></tr><tr><td>Suecia</td><td>4</td><td>3</td><td>1</td><td>2</td><td>0</td><td>3</td><td>0</td><td>+3</td></tr><tr><td>Bulgaria</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>2</td><td>5</td><td>-3</td></tr><tr><td>Uruguay</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>1</td><td>6</td><td>-5</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 4</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Polonia</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>12</td><td>3</td><td>+9</td></tr><tr><td>Argentina</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>7</td><td>5</td><td>+2</td></tr><tr><td>Italia</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>5</td><td>4</td><td>+1</td></tr><tr><td>Haití</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>14</td><td>-12</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>Argentina 1978</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo 1</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Italia</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>6</td><td>2</td><td>+4</td></tr><tr><td>Argentina</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>Francia</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>5</td><td>5</td><td>0</td></tr><tr><td>Hungría</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>3</td><td>8</td><td>-5</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 2</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Polonia</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>4</td><td>1</td><td>+3</td></tr><tr><td>Alemania Federal</td><td>4</td><td>3</td><td>1</td><td>2</td><td>0</td><td>6</td><td>0</td><td>+6</td></tr><tr><td>Túnez</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>2</td><td>+1</td></tr><tr><td>México</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>12</td><td>-10</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 3</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Austria</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>3</td><td>2</td><td>+1</td></tr><tr><td>Brasil</td><td>4</td><td>3</td><td>1</td><td>2</td><td>0</td><td>2</td><td>1</td><td>+1</td></tr><tr><td>España</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Suecia</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>1</td><td>3</td><td>-2</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 4</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Perú</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>7</td><td>2</td><td>+5</td></tr><tr><td>Países Bajos</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>5</td><td>3</td><td>+2</td></tr><tr><td>Escocia</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>5</td><td>6</td><td>-1</td></tr><tr><td>Irán</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>8</td><td>-6</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>España 1982</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo 1</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Polonia</td><td>4</td><td>3</td><td>1</td><td>2</td><td>0</td><td>5</td><td>1</td><td>+4</td></tr><tr><td>Italia</td><td>3</td><td>3</td><td>0</td><td>3</td><td>0</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Camerún</td><td>3</td><td>3</td><td>0</td><td>3</td><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>Perú</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>2</td><td>6</td><td>-4</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 2</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Alemania Federal</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>6</td><td>3</td><td>+3</td></tr><tr><td>Austria</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>3</td><td>1</td><td>+2</td></tr><tr><td>Argelia</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>5</td><td>5</td><td>0</td></tr><tr><td>Chile</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>3</td><td>8</td><td>-5</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 3</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Bélgica</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>3</td><td>1</td><td>+2</td></tr><tr><td>Argentina</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>6</td><td>2</td><td>+4</td></tr><tr><td>Hungría</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>12</td><td>6</td><td>+6</td></tr><tr><td>El Salvador</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>1</td><td>13</td><td>-12</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 4</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Inglaterra</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>6</td><td>1</td><td>+5</td></tr><tr><td>Francia</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>6</td><td>5</td><td>+1</td></tr><tr><td>Checoslovaquia</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>2</td><td>4</td><td>-2</td></tr><tr><td>Kuwait</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>6</td><td>-4</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 5</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Irlanda del Norte</td><td>4</td><td>3</td><td>1</td><td>2</td><td>0</td><td>2</td><td>1</td><td>+1</td></tr><tr><td>España</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>3</td><td>0</td></tr><tr><td>Yugoslavia</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Honduras</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>2</td><td>3</td><td>-1</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo 6</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Brasil</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>10</td><td>2</td><td>+8</td></tr><tr><td>Unión Soviética</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>6</td><td>4</td><td>+2</td></tr><tr><td>Escocia</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>8</td><td>8</td><td>0</td></tr><tr><td>Nueva Zelanda</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>12</td><td>-10</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>México 1986</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo A</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Argentina</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>6</td><td>2</td><td>+4</td></tr><tr><td>Italia</td><td>4</td><td>3</td><td>1</td><td>2</td><td>0</td><td>5</td><td>4</td><td>+1</td></tr><tr><td>Bulgaria</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>2</td><td>4</td><td>-2</td></tr><tr><td>Corea del Sur</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>4</td><td>7</td><td>-3</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo B</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>México</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>4</td><td>2</td><td>+2</td></tr><tr><td>Paraguay</td><td>4</td><td>3</td><td>1</td><td>2</td><td>0</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>Bélgica</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>5</td><td>5</td><td>0</td></tr><tr><td>Irak</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>1</td><td>4</td><td>-3</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo C</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Unión Soviética</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>9</td><td>1</td><td>+8</td></tr><tr><td>Francia</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>5</td><td>1</td><td>+4</td></tr><tr><td>Hungría</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>9</td><td>-7</td></tr><tr><td>Canadá</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>0</td><td>5</td><td>-5</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo D</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Brasil</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>5</td><td>0</td><td>+5</td></tr><tr><td>España</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>5</td><td>2</td><td>+3</td></tr><tr><td>Irlanda del Norte</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>6</td><td>-4</td></tr><tr><td>Argelia</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>1</td><td>5</td><td>-4</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo E</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Dinamarca</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>9</td><td>1</td><td>+8</td></tr><tr><td>Alemania Federal</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>4</td><td>-1</td></tr><tr><td>Uruguay</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>2</td><td>7</td><td>-5</td></tr><tr><td>Escocia</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>1</td><td>3</td><td>-2</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo F</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Marruecos</td><td>4</td><td>3</td><td>1</td><td>2</td><td>0</td><td>3</td><td>1</td><td>+2</td></tr><tr><td>Inglaterra</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>1</td><td>+2</td></tr><tr><td>Polonia</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>1</td><td>3</td><td>-2</td></tr><tr><td>Portugal</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>4</td><td>-2</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>Italia 1990</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo A</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Italia</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>4</td><td>0</td><td>+4</td></tr><tr><td>Checoslovaquia</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>6</td><td>3</td><td>+3</td></tr><tr><td>Austria</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>3</td><td>-1</td></tr><tr><td>EE. UU.</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>8</td><td>-6</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo B</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Camerún</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>3</td><td>5</td><td>-2</td></tr><tr><td>Rumanía</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>Argentina</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>2</td><td>+1</td></tr><tr><td>Unión Soviética</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>4</td><td>4</td><td>0</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo C</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Brasil</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>4</td><td>1</td><td>+3</td></tr><tr><td>Costa Rica</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>3</td><td>2</td><td>+1</td></tr><tr><td>Escocia</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>3</td><td>-1</td></tr><tr><td>Suecia</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>3</td><td>6</td><td>-3</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo D</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Alemania Federal</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>10</td><td>3</td><td>+7</td></tr><tr><td>Yugoslavia</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>6</td><td>5</td><td>+1</td></tr><tr><td>Colombia</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>2</td><td>+1</td></tr><tr><td>Emiratos Árabes Unidos</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>11</td><td>-9</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo E</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>España</td><td>5</td><td>3</td><td>2</td><td>1</td><td>0</td><td>5</td><td>2</td><td>+3</td></tr><tr><td>Bélgica</td><td>4</td><td>3</td><td>2</td><td>0</td><td>1</td><td>6</td><td>3</td><td>+3</td></tr><tr><td>Uruguay</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>3</td><td>-1</td></tr><tr><td>Corea del Sur</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>1</td><td>6</td><td>-5</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo F</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Inglaterra</td><td>4</td><td>3</td><td>1</td><td>2</td><td>0</td><td>2</td><td>1</td><td>+1</td></tr><tr><td>Irlanda</td><td>3</td><td>3</td><td>0</td><td>3</td><td>0</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Países Bajos</td><td>3</td><td>3</td><td>0</td><td>3</td><td>0</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Egipto</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>1</td><td>2</td><td>-1</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>Estados Unidos 1994</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo A</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Rumanía</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>5</td><td>5</td><td>0</td></tr><tr><td>Suiza</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>5</td><td>4</td><td>+1</td></tr><tr><td>EE. UU.</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>3</td><td>0</td></tr><tr><td>Colombia</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>4</td><td>5</td><td>-1</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo B</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Brasil</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>6</td><td>1</td><td>+5</td></tr><tr><td>Suecia</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>6</td><td>4</td><td>+2</td></tr><tr><td>Rusia</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>7</td><td>6</td><td>+1</td></tr><tr><td>Camerún</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>3</td><td>11</td><td>-8</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo C</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Alemania</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>5</td><td>3</td><td>+2</td></tr><tr><td>España</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>6</td><td>4</td><td>+2</td></tr><tr><td>Corea del Sur</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>4</td><td>5</td><td>-1</td></tr><tr><td>Bolivia</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>1</td><td>4</td><td>-3</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo D</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Nigeria</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>6</td><td>2</td><td>+4</td></tr><tr><td>Bulgaria</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>6</td><td>3</td><td>+3</td></tr><tr><td>Argentina</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>6</td><td>3</td><td>+3</td></tr><tr><td>Grecia</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>0</td><td>10</td><td>-10</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo E</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>México</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>3</td><td>0</td></tr><tr><td>Irlanda</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Italia</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Noruega</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo F</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Países Bajos</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>Arabia Saudita</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>Bélgica</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>2</td><td>1</td><td>+1</td></tr><tr><td>Marruecos</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>5</td><td>-3</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>Francia 1998</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo A</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Brasil</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>6</td><td>3</td><td>+3</td></tr><tr><td>Noruega</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>5</td><td>4</td><td>+1</td></tr><tr><td>Marruecos</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>5</td><td>5</td><td>0</td></tr><tr><td>Escocia</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>6</td><td>-4</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo B</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Italia</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>7</td><td>3</td><td>+4</td></tr><tr><td>Chile</td><td>3</td><td>3</td><td>0</td><td>3</td><td>0</td><td>4</td><td>4</td><td>0</td></tr><tr><td>Austria</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>3</td><td>4</td><td>-1</td></tr><tr><td>Camerún</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>2</td><td>5</td><td>-3</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo C</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Francia</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>9</td><td>1</td><td>+8</td></tr><tr><td>Dinamarca</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>3</td><td>0</td></tr><tr><td>Sudáfrica</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>3</td><td>6</td><td>-3</td></tr><tr><td>Arabia Saudita</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>7</td><td>-5</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo D</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Nigeria</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>5</td><td>5</td><td>0</td></tr><tr><td>Paraguay</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>3</td><td>1</td><td>+2</td></tr><tr><td>España</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>8</td><td>4</td><td>+4</td></tr><tr><td>Bulgaria</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>1</td><td>7</td><td>-6</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo E</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Países Bajos</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>7</td><td>2</td><td>+5</td></tr><tr><td>México</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>7</td><td>5</td><td>+2</td></tr><tr><td>Bélgica</td><td>3</td><td>3</td><td>0</td><td>3</td><td>0</td><td>3</td><td>3</td><td>0</td></tr><tr><td>Corea del Sur</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>9</td><td>-7</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo F</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Alemania</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>6</td><td>2</td><td>+4</td></tr><tr><td>Yugoslavia</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>4</td><td>2</td><td>+2</td></tr><tr><td>Irán</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>4</td><td>-2</td></tr><tr><td>EE. UU.</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>1</td><td>5</td><td>-4</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo G</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Rumanía</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>4</td><td>2</td><td>+2</td></tr><tr><td>Inglaterra</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>5</td><td>2</td><td>+3</td></tr><tr><td>Colombia</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>1</td><td>3</td><td>-2</td></tr><tr><td>Túnez</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>1</td><td>4</td><td>-3</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo H</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Argentina</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>7</td><td>0</td><td>+7</td></tr><tr><td>Croacia</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>4</td><td>2</td><td>+2</td></tr><tr><td>Jamaica</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>3</td><td>9</td><td>-6</td></tr><tr><td>Japón</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>1</td><td>4</td><td>-3</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>Corea del Sur / Japón 2002</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo A</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Dinamarca</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>5</td><td>2</td><td>+3</td></tr><tr><td>Senegal</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>5</td><td>4</td><td>+1</td></tr><tr><td>Uruguay</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>4</td><td>5</td><td>-1</td></tr><tr><td>Francia</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>0</td><td>3</td><td>-3</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo B</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>España</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>9</td><td>4</td><td>+5</td></tr><tr><td>Paraguay</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>6</td><td>6</td><td>0</td></tr><tr><td>Sudáfrica</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>5</td><td>5</td><td>0</td></tr><tr><td>Eslovenia</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>7</td><td>-5</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo C</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Brasil</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>11</td><td>3</td><td>+8</td></tr><tr><td>Turquía</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>5</td><td>3</td><td>+2</td></tr><tr><td>Costa Rica</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>5</td><td>6</td><td>-1</td></tr><tr><td>China</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>0</td><td>9</td><td>-9</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo D</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Corea del Sur</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>4</td><td>1</td><td>+3</td></tr><tr><td>EE. UU.</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>5</td><td>6</td><td>-1</td></tr><tr><td>Portugal</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>6</td><td>4</td><td>+2</td></tr><tr><td>Polonia</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>3</td><td>7</td><td>-4</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo E</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Alemania</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>11</td><td>1</td><td>+10</td></tr><tr><td>Irlanda</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>5</td><td>2</td><td>+3</td></tr><tr><td>Camerún</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>3</td><td>-1</td></tr><tr><td>Arabia Saudita</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>0</td><td>12</td><td>-12</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo F</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Suecia</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>Inglaterra</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>2</td><td>1</td><td>+1</td></tr><tr><td>Argentina</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Nigeria</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>1</td><td>3</td><td>-2</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo G</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>México</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>4</td><td>2</td><td>+2</td></tr><tr><td>Italia</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>Croacia</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>3</td><td>-1</td></tr><tr><td>Ecuador</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>4</td><td>-2</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo H</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Japón</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>5</td><td>2</td><td>+3</td></tr><tr><td>Bélgica</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>6</td><td>5</td><td>+1</td></tr><tr><td>Rusia</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>4</td><td>4</td><td>0</td></tr><tr><td>Túnez</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>1</td><td>5</td><td>-4</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>Alemania 2006</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo A</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Alemania</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>8</td><td>2</td><td>+6</td></tr><tr><td>Ecuador</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>5</td><td>3</td><td>+2</td></tr><tr><td>Polonia</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>4</td><td>-2</td></tr><tr><td>Costa Rica</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>3</td><td>9</td><td>-6</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo B</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Inglaterra</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>5</td><td>2</td><td>+3</td></tr><tr><td>Suecia</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>3</td><td>2</td><td>+1</td></tr><tr><td>Paraguay</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Trinidad y Tobago</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>0</td><td>4</td><td>-4</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo C</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Argentina</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>8</td><td>1</td><td>+7</td></tr><tr><td>Países Bajos</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>3</td><td>1</td><td>+2</td></tr><tr><td>Costa de Marfil</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>5</td><td>6</td><td>-1</td></tr><tr><td>Serbia y Montenegro</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>10</td><td>-8</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo D</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Portugal</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>5</td><td>1</td><td>+4</td></tr><tr><td>México</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>Angola</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>1</td><td>2</td><td>-1</td></tr><tr><td>Irán</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>6</td><td>-4</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo E</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Italia</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>5</td><td>1</td><td>+4</td></tr><tr><td>Ghana</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>República Checa</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>3</td><td>4</td><td>-1</td></tr><tr><td>EE. UU.</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>6</td><td>-4</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo F</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Brasil</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>7</td><td>1</td><td>+6</td></tr><tr><td>Australia</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>5</td><td>5</td><td>0</td></tr><tr><td>Croacia</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>2</td><td>3</td><td>-1</td></tr><tr><td>Japón</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>7</td><td>-5</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo G</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Suiza</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>4</td><td>0</td><td>+4</td></tr><tr><td>Francia</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>3</td><td>1</td><td>+2</td></tr><tr><td>Corea del Sur</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>4</td><td>-1</td></tr><tr><td>Togo</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>1</td><td>6</td><td>-5</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo H</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>España</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>8</td><td>1</td><td>+7</td></tr><tr><td>Ucrania</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>5</td><td>4</td><td>+1</td></tr><tr><td>Túnez</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>3</td><td>6</td><td>-3</td></tr><tr><td>Arabia Saudita</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>7</td><td>-5</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>Sudáfrica 2010</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo A</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Uruguay</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>4</td><td>0</td><td>+4</td></tr><tr><td>México</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>2</td><td>+1</td></tr><tr><td>Sudáfrica</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>5</td><td>-2</td></tr><tr><td>Francia</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>1</td><td>4</td><td>-3</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo B</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Argentina</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>7</td><td>1</td><td>+6</td></tr><tr><td>Corea del Sur</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>5</td><td>6</td><td>-1</td></tr><tr><td>Grecia</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>5</td><td>-3</td></tr><tr><td>Nigeria</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>3</td><td>5</td><td>-2</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo C</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>EE. UU.</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>Inglaterra</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>2</td><td>1</td><td>+1</td></tr><tr><td>Eslovenia</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>3</td><td>0</td></tr><tr><td>Argelia</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>0</td><td>2</td><td>-2</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo D</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Alemania</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>5</td><td>1</td><td>+4</td></tr><tr><td>Ghana</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Australia</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>6</td><td>-3</td></tr><tr><td>Serbia</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>3</td><td>-1</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo E</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Países Bajos</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>5</td><td>1</td><td>+4</td></tr><tr><td>Japón</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>4</td><td>2</td><td>+2</td></tr><tr><td>Dinamarca</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>3</td><td>6</td><td>-3</td></tr><tr><td>Camerún</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>5</td><td>-3</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo F</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Paraguay</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>3</td><td>1</td><td>+2</td></tr><tr><td>Eslovaquia</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>5</td><td>-1</td></tr><tr><td>Nueva Zelanda</td><td>3</td><td>3</td><td>0</td><td>3</td><td>0</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Italia</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>4</td><td>5</td><td>-1</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo G</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Brasil</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>5</td><td>2</td><td>+3</td></tr><tr><td>Portugal</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>7</td><td>0</td><td>+7</td></tr><tr><td>Costa de Marfil</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>Corea del Norte</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>1</td><td>12</td><td>-11</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo H</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>España</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>4</td><td>2</td><td>+2</td></tr><tr><td>Chile</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>3</td><td>2</td><td>+1</td></tr><tr><td>Suiza</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td></tr><tr><td>Honduras</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>0</td><td>3</td><td>-3</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>Brasil 2014</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo A</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Brasil</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>7</td><td>2</td><td>+5</td></tr><tr><td>México</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>4</td><td>1</td><td>+3</td></tr><tr><td>Croacia</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>6</td><td>6</td><td>0</td></tr><tr><td>Camerún</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>1</td><td>9</td><td>-8</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo B</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Países Bajos</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>10</td><td>3</td><td>+7</td></tr><tr><td>Chile</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>5</td><td>3</td><td>+2</td></tr><tr><td>España</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>4</td><td>7</td><td>-3</td></tr><tr><td>Australia</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>3</td><td>9</td><td>-6</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo C</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Colombia</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>9</td><td>2</td><td>+7</td></tr><tr><td>Grecia</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>4</td><td>-2</td></tr><tr><td>Costa de Marfil</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>4</td><td>5</td><td>-1</td></tr><tr><td>Japón</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>6</td><td>-4</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo D</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Costa Rica</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>4</td><td>1</td><td>+3</td></tr><tr><td>Uruguay</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>4</td><td>4</td><td>0</td></tr><tr><td>Italia</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>3</td><td>-1</td></tr><tr><td>Inglaterra</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>4</td><td>-2</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo E</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Francia</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>8</td><td>2</td><td>+6</td></tr><tr><td>Suiza</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>7</td><td>6</td><td>+1</td></tr><tr><td>Ecuador</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>3</td><td>0</td></tr><tr><td>Honduras</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>1</td><td>8</td><td>-7</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo F</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Argentina</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>6</td><td>3</td><td>+3</td></tr><tr><td>Nigeria</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>3</td><td>0</td></tr><tr><td>Bosnia y Herzegovina</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>4</td><td>4</td><td>0</td></tr><tr><td>Irán</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>1</td><td>4</td><td>-3</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo G</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Alemania</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>7</td><td>2</td><td>+5</td></tr><tr><td>EE. UU.</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>4</td><td>0</td></tr><tr><td>Portugal</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>7</td><td>-3</td></tr><tr><td>Ghana</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>4</td><td>6</td><td>-2</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo H</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Bélgica</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>4</td><td>1</td><td>+3</td></tr><tr><td>Argelia</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>6</td><td>5</td><td>+1</td></tr><tr><td>Rusia</td><td>2</td><td>3</td><td>0</td><td>2</td><td>1</td><td>2</td><td>3</td><td>-1</td></tr><tr><td>Corea del Sur</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>3</td><td>6</td><td>-3</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>Rusia 2018</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo A</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Uruguay</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>5</td><td>0</td><td>+5</td></tr><tr><td>Rusia</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>8</td><td>4</td><td>+4</td></tr><tr><td>Arabia Saudita</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>7</td><td>-5</td></tr><tr><td>Egipto</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>6</td><td>-4</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo B</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>España</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>6</td><td>5</td><td>+1</td></tr><tr><td>Portugal</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>5</td><td>4</td><td>+1</td></tr><tr><td>Irán</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Marruecos</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>4</td><td>-2</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo C</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Francia</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>3</td><td>1</td><td>+2</td></tr><tr><td>Dinamarca</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>2</td><td>1</td><td>+1</td></tr><tr><td>Perú</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Australia</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>5</td><td>-3</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo D</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Croacia</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>7</td><td>1</td><td>+6</td></tr><tr><td>Argentina</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>3</td><td>5</td><td>-2</td></tr><tr><td>Nigeria</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>3</td><td>4</td><td>-1</td></tr><tr><td>Islandia</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>5</td><td>-3</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo E</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Brasil</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>5</td><td>1</td><td>+4</td></tr><tr><td>Suiza</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>5</td><td>4</td><td>+1</td></tr><tr><td>Serbia</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>4</td><td>-2</td></tr><tr><td>Costa Rica</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>2</td><td>5</td><td>-3</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo F</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Suecia</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>5</td><td>2</td><td>+3</td></tr><tr><td>México</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>3</td><td>4</td><td>-1</td></tr><tr><td>Corea del Sur</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>3</td><td>3</td><td>0</td></tr><tr><td>Alemania</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>4</td><td>-2</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo G</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Bélgica</td><td>9</td><td>3</td><td>3</td><td>0</td><td>0</td><td>9</td><td>2</td><td>+7</td></tr><tr><td>Inglaterra</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>8</td><td>3</td><td>+5</td></tr><tr><td>Túnez</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>5</td><td>8</td><td>-3</td></tr><tr><td>Panamá</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>11</td><td>-9</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo H</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Colombia</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>5</td><td>2</td><td>+3</td></tr><tr><td>Japón</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>4</td><td>0</td></tr><tr><td>Senegal</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>4</td><td>0</td></tr><tr><td>Polonia</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>5</td><td>-3</td></tr></tbody></table></div>
+</div>
+</details>
+<details class="mundial">
+<summary>Catar 2022</summary>
+<div class="tables-container">
+<div class="table-half"><h4>Grupo A</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Países Bajos</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>5</td><td>1</td><td>+4</td></tr><tr><td>Senegal</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>5</td><td>4</td><td>+1</td></tr><tr><td>Ecuador</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>Catar</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>1</td><td>7</td><td>-6</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo B</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Inglaterra</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>9</td><td>2</td><td>+7</td></tr><tr><td>EE. UU.</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>2</td><td>1</td><td>+1</td></tr><tr><td>Irán</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>4</td><td>7</td><td>-3</td></tr><tr><td>Gales</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>1</td><td>6</td><td>-5</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo C</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Argentina</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>5</td><td>2</td><td>+3</td></tr><tr><td>Polonia</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>0</td></tr><tr><td>México</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>3</td><td>-1</td></tr><tr><td>Arabia Saudita</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>3</td><td>5</td><td>-2</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo D</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Francia</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>6</td><td>3</td><td>+3</td></tr><tr><td>Australia</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>3</td><td>4</td><td>-1</td></tr><tr><td>Túnez</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td></tr><tr><td>Dinamarca</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>1</td><td>3</td><td>-2</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo E</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Japón</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>España</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>9</td><td>3</td><td>+6</td></tr><tr><td>Alemania</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>6</td><td>5</td><td>+1</td></tr><tr><td>Costa Rica</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>3</td><td>11</td><td>-8</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo F</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Marruecos</td><td>7</td><td>3</td><td>2</td><td>1</td><td>0</td><td>4</td><td>1</td><td>+3</td></tr><tr><td>Croacia</td><td>5</td><td>3</td><td>1</td><td>2</td><td>0</td><td>4</td><td>1</td><td>+3</td></tr><tr><td>Bélgica</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>1</td><td>2</td><td>-1</td></tr><tr><td>Canadá</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>7</td><td>-5</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo G</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Brasil</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>3</td><td>1</td><td>+2</td></tr><tr><td>Suiza</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>4</td><td>3</td><td>+1</td></tr><tr><td>Camerún</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>4</td><td>0</td></tr><tr><td>Serbia</td><td>1</td><td>3</td><td>0</td><td>1</td><td>2</td><td>5</td><td>8</td><td>-3</td></tr></tbody></table></div>
+<div class="table-half"><h4>Grupo H</h4><table><thead><tr><th>Equipo</th><th>Pts</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th></tr></thead><tbody><tr><td>Portugal</td><td>6</td><td>3</td><td>2</td><td>0</td><td>1</td><td>6</td><td>4</td><td>+2</td></tr><tr><td>Corea del Sur</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>4</td><td>0</td></tr><tr><td>Uruguay</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Ghana</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>5</td><td>7</td><td>-2</td></tr></tbody></table></div>
+</div>
+</details>
+</section>
+<section id="campeones">
+<h2>Campeones y Subcampeones</h2>
+<div class="table-scroll">
+<table class="finals-table">
+<thead>
+<tr>
+<th>Año</th>
+<th>Campeón</th>
+<th>Subcampeón</th>
+<th>Resultado</th>
+<th>Sede</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>1930</td><td>Uruguay</td><td>Argentina</td><td>4-2</td><td>Uruguay</td></tr>
+<tr><td>1934</td><td>Italia</td><td>Checoslovaquia</td><td>2-1 (prórroga)</td><td>Italia</td></tr>
+<tr><td>1938</td><td>Italia</td><td>Hungría</td><td>4-2</td><td>Francia</td></tr>
+<tr><td>1950</td><td>Uruguay</td><td>Brasil</td><td>2-1</td><td>Brasil</td></tr>
+<tr><td>1954</td><td>Alemania Federal</td><td>Hungría</td><td>3-2</td><td>Suiza</td></tr>
+<tr><td>1958</td><td>Brasil</td><td>Suecia</td><td>5-2</td><td>Suecia</td></tr>
+<tr><td>1962</td><td>Brasil</td><td>Checoslovaquia</td><td>3-1</td><td>Chile</td></tr>
+<tr><td>1966</td><td>Inglaterra</td><td>Alemania Federal</td><td>4-2 (prórroga)</td><td>Inglaterra</td></tr>
+<tr><td>1970</td><td>Brasil</td><td>Italia</td><td>4-1</td><td>México</td></tr>
+<tr><td>1974</td><td>Alemania Federal</td><td>Países Bajos</td><td>2-1</td><td>Alemania</td></tr>
+<tr><td>1978</td><td>Argentina</td><td>Países Bajos</td><td>3-1 (prórroga)</td><td>Argentina</td></tr>
+<tr><td>1982</td><td>Italia</td><td>Alemania Federal</td><td>3-1</td><td>España</td></tr>
+<tr><td>1986</td><td>Argentina</td><td>Alemania Federal</td><td>3-2</td><td>México</td></tr>
+<tr><td>1990</td><td>Alemania Federal</td><td>Argentina</td><td>1-0</td><td>Italia</td></tr>
+<tr><td>1994</td><td>Brasil</td><td>Italia</td><td>0-0 (3-2 pen.)</td><td>Estados Unidos</td></tr>
+<tr><td>1998</td><td>Francia</td><td>Brasil</td><td>3-0</td><td>Francia</td></tr>
+<tr><td>2002</td><td>Brasil</td><td>Alemania</td><td>2-0</td><td>Corea del Sur / Japón</td></tr>
+<tr><td>2006</td><td>Italia</td><td>Francia</td><td>1-1 (5-3 pen.)</td><td>Alemania</td></tr>
+<tr><td>2010</td><td>España</td><td>Países Bajos</td><td>1-0 (prórroga)</td><td>Sudáfrica</td></tr>
+<tr><td>2014</td><td>Alemania</td><td>Argentina</td><td>1-0 (prórroga)</td><td>Brasil</td></tr>
+<tr><td>2018</td><td>Francia</td><td>Croacia</td><td>4-2</td><td>Rusia</td></tr>
+<tr><td>2022</td><td>Argentina</td><td>Francia</td><td>3-3 (4-2 pen.)</td><td>Catar</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="goleadores">
+<h2>Goleadores y Asistidores</h2>
+</section>
+<section id="premios">
+<h2>Premios Históricos</h2>
+</section>
+<section id="controversias">
+<h2>Hechos Históricos y Controversias</h2>
+</section>
+</main>
+<footer class="footer">
+<p>Lucas Viñolo Lafuente · Alexis Uriel Gomez Duarte</p>
+<p>6°2 · 2026</p>
+</footer>
 </body>
 </html>
